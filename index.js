@@ -1,1 +1,2 @@
-alert{quansol.alert}
+alert
+{quansol.alter"bonjour"};
